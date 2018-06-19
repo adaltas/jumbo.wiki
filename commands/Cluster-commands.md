@@ -25,7 +25,7 @@ Delete a cluster previously created. On deletion, the Vagrant virtual machines o
 
 **Command: `exit`**
 
-> Only usefull in the Jumbo shell.
+:information_source: *Only useful in the Jumbo shell.*
 
 Clean the Jumbo shell context.
 
@@ -115,9 +115,9 @@ Stop the virtual machines of a cluster.
 
 **Command: `use [name]`**
 
-> :information_source: Only usefull in the Jumbo shell.
+:information_source: Only useful in the Jumbo shell.
 
-Set the context to a previously created cluster. The context allows to use Jumbo without specifying the cluster on every command. The current context is indicated next to `jumbo` in the shell:
+Set the context to a previously created cluster. The context allows using Jumbo without specifying the cluster on every command. The current context is indicated next to `jumbo` in the shell:
 
 ```
 jumbo > use mycluster
