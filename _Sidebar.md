@@ -32,5 +32,5 @@
         * [Add component](https://github.com/adaltas/jumbo/wiki/component-commands#add-component)
         * [List components](https://github.com/adaltas/jumbo/wiki/component-commands#list-components)
         * [Remove component](https://github.com/adaltas/jumbo/wiki/component-commands#remove-component)
-* [Supported services](https://github.com/adaltas/jumbo/wiki/supported-services)
+* [Supported services](https://github.com/adaltas/jumbo/wiki/supported-services-and-components)
 * [Versions](https://github.com/adaltas/jumbo/wiki/versions)
