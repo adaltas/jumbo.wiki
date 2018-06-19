@@ -3,7 +3,7 @@
 **Command: `addcomponent [name]`**
 
 Add a component to a node.
-The list of the components is available in the [Supported services](../supported.md) section.
+The list of the components is available in the [Supported services](https://github.com/adaltas/jumbo/wiki/supported-services-and-components) section.
 
 **Options**
 

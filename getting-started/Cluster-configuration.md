@@ -90,11 +90,11 @@ When installing a service, all its components are auto-installed on the best fit
 
 Note that the service's clients will always be installed on all hosts (even with `--no-auto`) and on nodes created after the service installation. However you can use `rmcomponent` to delete them individually afterward.
 
-A list of all the services supported by Jumbo is available [here](#supported-services-and-components).
+A list of all the services supported by Jumbo is available [here](https://github.com/adaltas/jumbo/wiki/supported-services-and-components).
 
 
 :information_source: **High Availability support**  
-Some services support High Availability ([list](../supported.md#services-supporting-high-availability)).  
+Some services support High Availability ([list](https://github.com/adaltas/jumbo/wiki/supported-services-and-components#services-supporting-high-availability)).  
 To install a service in HA, use the tag `--ha` with the command `addservice`.
 
 #### Component installation

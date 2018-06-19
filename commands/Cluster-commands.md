@@ -70,7 +70,7 @@ Restart the virtual machines of a cluster.
 
 **Command: `setrepo [name]`**
 
-Set an URL to use for repositories downloads. The repositories that can be set are `ambari_repo` and `vdf`. See the [Advanced usage](../advanced-usage.md) section for more details.
+Set an URL to use for repositories downloads. The repositories that can be set are `ambari_repo` and `vdf`. See the [Advanced usage](https://github.com/adaltas/jumbo/wiki/advanced-usage) section for more details.
 
 **Options**
 

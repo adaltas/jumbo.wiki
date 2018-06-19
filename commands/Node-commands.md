@@ -6,7 +6,7 @@ Add a new empty node to a cluster.
 
 **Options**
 
-- `--types` or `-t` (required) - The node type(s) to choose between `master`, `sidemaster`, `edge`, `worker`, `ldap`. Type `-t` before each type. See [Key principles](../getting-started/key-principles.md) for type descriptions and [Avanced usage](../advanced-usage.md) for custom type creation.
+- `--types` or `-t` (required) - The node type(s) to choose between `master`, `sidemaster`, `edge`, `worker`, `ldap`. Type `-t` before each type. See [Key principles](https://github.com/adaltas/jumbo/wiki/key-principles) for type descriptions and [Avanced usage](https://github.com/adaltas/jumbo/wiki/advanced-usage) for custom type creation.
 - `--ip` or `-i` (prompt if not specified) - The node IP address.
 - `--ram` or `-r` (prompt if not specified) - The memory allocated to the node in MB.
 - `--cpus` or `-p` - The number of CPUs allocated to the node, 1 by default.

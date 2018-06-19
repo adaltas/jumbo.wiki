@@ -1,6 +1,6 @@
 ## Repositories URLs
 
-You might want to use local repositories for your cluster to avoid unnecessary downloads. It is possible to configure the URLs used by Jumbo during the cluster provisioning with the [`setrepo`](commands/cluster.md#set-repo) command or on [cluster creation](commands/cluster.md#create) for:
+You might want to use local repositories for your cluster to avoid unnecessary downloads. It is possible to configure the URLs used by Jumbo during the cluster provisioning with the [`setrepo`](https://github.com/adaltas/jumbo/wiki/cluster-commands#set-repo) command or on [cluster creation](https://github.com/adaltas/jumbo/wiki/cluster-commands#create) for:
 - the Ambari repository (`ambari_repo`) - only Ambari 2.6.0 and higher versions are supported by Jumbo. Don't hesitate to contribute if you need support for other versions!
 - the VDF file URL (`vdf`)
 

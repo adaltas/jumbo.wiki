@@ -23,7 +23,7 @@
 ## Underlying tools versions
 
 By default, Jumbo uses these versions for the tools that it coordinates.  
-Some versions can be easily changed as detailed in the [Advanced usage](advanced-usage.md) section.
+Some versions can be easily changed as detailed in the [Advanced usage](https://github.com/adaltas/jumbo/wiki/advanced-usage) section.
 
 ### Vagrant
 

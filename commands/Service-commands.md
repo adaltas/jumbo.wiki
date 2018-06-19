@@ -3,13 +3,13 @@
 **Command: `addservice [name]`**
 
 Add a service to a cluster and install the service's clients on all nodes. By default, also auto-install the service's components on the best fitting hosts.  
-The list of the services is available in the [Supported services](../supported.md) section.
+The list of the services is available in the [Supported services](https://github.com/adaltas/jumbo/wiki/supported-services-and-components) section.
 
 **Options**
 
 - `--cluster` or `-c` - The cluster to which the service should be added.
-- `--no-auto` - Avoid the auto-installation of the components. Only the clients will be installed. See [`addcomponent`](component.md#add-component) for manual component installation.
-- `--ha` or `-h` - Install the service in High Availability mode. Not available for all services (list [here](../supported.md#services-supporting-high-availability)).
+- `--no-auto` - Avoid the auto-installation of the components. Only the clients will be installed. See [`addcomponent`](https://github.com/adaltas/jumbo/wiki/component-commands#add-component) for manual component installation.
+- `--ha` or `-h` - Install the service in High Availability mode. Not available for all services (list [here](https://github.com/adaltas/jumbo/wiki/supported#services-supporting-high-availability)).
 - `--recursive` or `-r` - Also install all the service's dependencies (components and services).
 
 ---
