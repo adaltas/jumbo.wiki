@@ -1,5 +1,3 @@
-# Installation
-
 > **tip**
 > **Requirements**
 > - Vagrant has to be installed on your local machine.

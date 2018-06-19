@@ -1,5 +1,3 @@
-# Jumbo CLI
-
 In this section you will find all the commands available in the Jumbo CLI to manipulate:
 - [clusters](cluster.md)
 - [nodes](node.md)

@@ -1,5 +1,3 @@
-# Cluster configuration
-
 Now we are ready to create and configure our first cluster with Jumbo!
 
 ## Cluster creation and Jumbo context

@@ -1,5 +1,3 @@
-# Advanced usage
-
 ## Repositories URLs
 
 You might want to use local repositories for your cluster to avoid unnecessary downloads. It is possible to configure the URLs used by Jumbo during the cluster provisioning with the [`setrepo`](commands/cluster.md#set-repo) command or on [cluster creation](commands/cluster.md#create) for:

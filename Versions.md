@@ -1,5 +1,3 @@
-# Versions
-
 ## Jumbo versions
 
 - **v0.1** - 27/04/18: **First stable release**

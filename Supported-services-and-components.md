@@ -1,5 +1,3 @@
-# Supported services and components
-
 All the client components (tagged in the table) are always auto-installed on all hosts on service installation but can be uninstalled manually.  
 A component can only be installed on a limited number of node's types (see table). The types order has an importance because a component will be installed first on the node of the first type on auto-installation.
 

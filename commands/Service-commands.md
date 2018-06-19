@@ -1,5 +1,3 @@
-# Service commands
-
 ## Add service
 
 **Command: `addservice [name]`**

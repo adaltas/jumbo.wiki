@@ -1,5 +1,3 @@
-# Cluster commands
-
 ## Create
 
 **Command: `create [name]`**

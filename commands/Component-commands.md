@@ -1,5 +1,3 @@
-# Component commands
-
 ## Add component
 
 **Command: `addcomponent [name]`**

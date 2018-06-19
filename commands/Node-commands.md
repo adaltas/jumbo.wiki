@@ -1,5 +1,3 @@
-# Node commands
-
 ## Add node
 
 **Command: `addnode [name]`**

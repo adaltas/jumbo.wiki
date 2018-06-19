@@ -1,5 +1,3 @@
-# Key principles
-
 Jumbo manages the following types of items:
 - `cluster`: a cluster of VMs;
 - `node`: a virtual machine managed by Vagrant. A `node` belongs to a `cluster`;
