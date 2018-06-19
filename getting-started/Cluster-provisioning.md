@@ -3,7 +3,6 @@ Each cluster created with Jumbo has a dedicated folder in `~/.jumbo/`. Jumbo gen
 You will see a thread of operations ran by Ansible. At the end of the thread, Jumbo gives you a link to the Ambari WebUI where you can follow the Hadoop cluster installation progress:
 
 ```shell
-**[terminal]
 TASK [postblueprint : Waiting for HDP install] *********************************
 ok: [smaster] => {
     "msg": [
@@ -14,19 +13,16 @@ ok: [smaster] => {
 }
 ```
 
-> **info**
-> **What to do in case of failure during provision?**  
-> This can happen for random reasons (like a very slow internet connexion hitting timeouts, etc...), you should just try to provision the cluster again by using the `provision` command.
+**What to do in case of failure during provision?**  
+This can happen for random reasons (like a very slow internet connexion hitting timeouts, etc...), you should just try to provision the cluster again by using the `provision` command.
 
 At this state you can already connect as root to any host of the cluster via ssh (be sure to have a set of key in your .ssh folder, your public key will automatically be added to the `authorized_keys` of the nodes):
 
 ```shell
-**[terminal]
 ssh root@10.10.10.11
 ```
 
-> **danger**
-> **Before starting working on the cluster, be sure that it is entirely configured as you want!** (If you modify the cluster configuration with Jumbo after provisioning, you will have to `vagrant destroy -f` and `vagrant up` again in your project folder in `/~.jumbo/CLUSTER_NAME/` to apply changes)  
+**Before starting working on the cluster, be sure that it is entirely configured as you want!** (If you modify the cluster configuration with Jumbo after provisioning, you will have to `vagrant destroy -f` and `vagrant up` again in your project folder in `/~.jumbo/CLUSTER_NAME/` to apply changes)  
 
 The state of the machines can be controlled with the following commands:
 - `start` to boot machines (equivalent to `vagrant up` in your project folder)

@@ -34,14 +34,10 @@ You then have to host this file on an HTTPD server and register it with `setrepo
 
 ## Kerberos
 
-> **danger**
-> We don't recommend using Kerberos if you are not familiar with it.
-
 Jumbo supports the use of Kerberos to secure the cluster. `KERBEROS` is a Jumbo service with no component that can be added like any other service:
 
 ```
-**[terminal]
-**[prompt jumbo (mycluster) > ]**[command addservice KERBEROS]
+jumbo (mycluster) > addservice KERBEROS
 ```
 
 The cluster will be kerberized after the HDP installation.  
@@ -53,37 +49,37 @@ In `jumbo/core/config/services.json`, the services are defined as follow:
 
 ```python
 {
-	"name": "ANSIBLE",				# service name
-	"components": [				   # list of the components of the service
+	"name": "ANSIBLE",			  # service name
+	"components": [				  # list of the components of the service
 		{
 			"name": "ANSIBLE_CLIENT", # component name
-			"hosts_types": [		  # node types on which the component...
-				"edge"                # ...can be installed
+			"hosts_types": [	  # node types on which the component...
+				"edge"            # ...can be installed
 			],
 			"abbr": "ANSIBLE_C",	  # component abbreviation
 			"number": {
-			"default": 1,			 # number needed in default mode
-			"ha": 1			       # number needed in HA mode
+			"default": 1,		  # number needed in default mode
+			"ha": 1			  # number needed in HA mode
 			}
 		}
 	],
 	"requirements": {
-		"ram": 1000,                  # not used yet
-		"disk": 10000,			    # not used yet
-		"nodes": {					# number of node of each type required...
-			"default": {			  # ...for the service
+		"ram": 1000,                	  # not used yet
+		"disk": 10000,			  # not used yet
+		"nodes": {			  # number of node of each type required...
+			"default": {		  # ...for the service
 				"edge": 1
 			},
 			"ha": {
 				"edge": 1
 			}
 		},
-		"services": {				 # other services on which the service depends
+		"services": {			  # other services on which the service depends
 			"default": [],
 			"ha": []
 		}
 	},
-	"auto_install": []				# clients that will always be installed
+	"auto_install": []			  # clients that will always be installed
 }
 ```
 
@@ -91,6 +87,4 @@ A component can only be installed on nodes of `hosts_types` types. You might wan
 - the `node_types` list;
 - `hosts_types` lists of the components that you want to install on nodes of the new type.
 
-
-> **info**
-> On auto-installation of a service, the components are added in priority to nodes of the first type of the `hosts_types` list.
+*On auto-installation of a service, the components are added in priority to nodes of the first type of the `hosts_types` list.*

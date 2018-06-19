@@ -6,7 +6,6 @@
 ## On Linux
 
 ```shell
-**[terminal]
 git clone jumbo jumbo_dir
 cd jumbo_dir
 pip install .

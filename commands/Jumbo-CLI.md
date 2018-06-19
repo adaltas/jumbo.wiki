@@ -1,8 +1,8 @@
 In this section you will find all the commands available in the Jumbo CLI to manipulate:
-- [clusters](cluster.md)
-- [nodes](node.md)
-- [services](service.md)
-- [components](component.md)
+- [clusters](https://github.com/adaltas/jumbo/wiki/cluster-commands)
+- [nodes](https://github.com/adaltas/jumbo/wiki/node-commands)
+- [services](https://github.com/adaltas/jumbo/wiki/service-commands)
+- [components](https://github.com/adaltas/jumbo/wiki/component-commands)
 
 There are two ways of using the CLI:
 - By typing each command individually with `jumbo [command]` in your terminal;
