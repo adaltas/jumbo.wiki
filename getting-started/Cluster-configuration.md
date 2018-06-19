@@ -27,7 +27,7 @@ jumbo (anothercluster) >
 
 Now that we have created our cluster, lets add 3 virtual machines to it:
 
-> Adjust the RAM of VMs to your local machine!
+:warning: Adjust the RAM of VMs to your local machine!
 
 ```shell
 jumbo (mycluster) > addnode master --types master --ip 10.10.10.11 --ram 2048
@@ -93,9 +93,9 @@ Note that the service's clients will always be installed on all hosts (even with
 A list of all the services supported by Jumbo is available [here](#supported-services-and-components).
 
 
-> **High Availability support**  
-> Some services support High Availability ([list](../supported.md#services-supporting-high-availability)).  
-> To install a service in HA, use the tag `--ha` with the command `addservice`.
+:information_source: **High Availability support**  
+Some services support High Availability ([list](../supported.md#services-supporting-high-availability)).  
+To install a service in HA, use the tag `--ha` with the command `addservice`.
 
 #### Component installation
 
