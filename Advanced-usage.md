@@ -87,4 +87,4 @@ A component can only be installed on nodes of `hosts_types` types. You might wan
 - the `node_types` list;
 - `hosts_types` lists of the components that you want to install on nodes of the new type.
 
-*On auto-installation of a service, the components are added in priority to nodes of the first type of the `hosts_types` list.*
+:information_source: On auto-installation of a service, the components are added in priority to nodes of the first type of the `hosts_types` list.
