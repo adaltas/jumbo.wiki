@@ -115,7 +115,7 @@ Stop the virtual machines of a cluster.
 
 **Command: `use [name]`**
 
-:information_source: Only useful in the Jumbo shell.
+:information_source: *Only useful in the Jumbo shell.*
 
 Set the context to a previously created cluster. The context allows using Jumbo without specifying the cluster on every command. The current context is indicated next to `jumbo` in the shell:
 
