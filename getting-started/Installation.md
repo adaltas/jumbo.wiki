@@ -1,7 +1,6 @@
-> **tip**
-> **Requirements**
-> - Vagrant has to be installed on your local machine.
-> - You need a valid SSH public key in `~/.ssh/id_rsa.pub` to provision the clusters.
+:clipboard: **Requirements**
+- Vagrant has to be installed on your local machine.
+- You need a valid SSH public key in `~/.ssh/id_rsa.pub` to provision the clusters.
 
 ## On Linux
 
